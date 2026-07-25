@@ -1,0 +1,1105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NextRung Consulting Services helps organisations solve complex strategy, finance, operations, analytics and transformation challenges.">
+  <meta name="theme-color" content="#102a43">
+  <meta property="og:title" content="NextRung Consulting Services">
+  <meta property="og:description" content="Clarity for the next move. Momentum for the next rung.">
+  <meta property="og:type" content="website">
+  <title>NextRung Consulting Services</title>
+  <style>
+    :root {
+      --navy: #102a43;
+      --navy-2: #173f5f;
+      --navy-3: #0b2033;
+      --teal: #00a6a6;
+      --teal-dark: #007f82;
+      --teal-soft: #dff7f5;
+      --gold: #d9a441;
+      --ink: #172532;
+      --muted: #5f6f7c;
+      --line: #dbe6e9;
+      --surface: #f4f8f9;
+      --white: #ffffff;
+      --shadow-sm: 0 8px 30px rgba(16, 42, 67, 0.08);
+      --shadow-lg: 0 24px 70px rgba(9, 31, 49, 0.18);
+      --radius: 20px;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--white);
+      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    button, input, textarea, select { font: inherit; }
+
+    :focus-visible {
+      outline: 3px solid rgba(0, 166, 166, 0.45);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: min(calc(100% - 40px), var(--max));
+      margin-inline: auto;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 14px;
+      color: var(--teal-dark);
+      font-size: 0.77rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 2px;
+      background: currentColor;
+    }
+
+    .section-heading {
+      max-width: 760px;
+      margin-bottom: 46px;
+    }
+
+    .section-heading h2 {
+      margin: 0 0 16px;
+      color: var(--navy);
+      font-size: clamp(2rem, 4vw, 3.25rem);
+      line-height: 1.08;
+      letter-spacing: -0.045em;
+    }
+
+    .section-heading p {
+      max-width: 680px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.04rem;
+    }
+
+    .site-header {
+      position: sticky;
+      z-index: 100;
+      top: 0;
+      border-bottom: 1px solid rgba(219, 230, 233, 0.72);
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(16px);
+    }
+
+    .nav {
+      display: flex;
+      min-height: 78px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 13px;
+      color: var(--navy);
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      position: relative;
+      width: 48px;
+      height: 38px;
+      flex: 0 0 auto;
+    }
+
+    .brand-mark span {
+      position: absolute;
+      width: 16px;
+      height: 6px;
+      border-radius: 2px 2px 0 0;
+      background: var(--navy);
+    }
+
+    .brand-mark .step-1 { left: 0; bottom: 2px; }
+    .brand-mark .step-2 { left: 14px; bottom: 13px; }
+    .brand-mark .step-3 { left: 28px; bottom: 24px; background: var(--teal); }
+
+    .brand-mark .step-1::after,
+    .brand-mark .step-2::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 6px;
+      height: 13px;
+      background: inherit;
+    }
+
+    .brand-mark .step-3::after {
+      content: "";
+      position: absolute;
+      right: -7px;
+      top: -5px;
+      width: 0;
+      height: 0;
+      border-top: 8px solid transparent;
+      border-bottom: 8px solid transparent;
+      border-left: 10px solid var(--teal);
+    }
+
+    .brand-copy strong {
+      display: block;
+      font-size: 1.19rem;
+      line-height: 1;
+      letter-spacing: -0.03em;
+    }
+
+    .brand-copy small {
+      display: block;
+      margin-top: 5px;
+      color: var(--teal-dark);
+      font-size: 0.57rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      color: #354959;
+      font-size: 0.9rem;
+      font-weight: 650;
+      text-decoration: none;
+      transition: color 160ms ease;
+    }
+
+    .nav-links a:hover { color: var(--teal-dark); }
+
+    .nav-links .nav-cta {
+      padding: 11px 17px;
+      border-radius: 999px;
+      color: var(--white);
+      background: var(--navy);
+    }
+
+    .nav-links .nav-cta:hover { color: var(--white); background: var(--teal-dark); }
+
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      color: var(--navy);
+      background: var(--white);
+      cursor: pointer;
+    }
+
+    .menu-toggle span,
+    .menu-toggle::before,
+    .menu-toggle::after {
+      content: "";
+      display: block;
+      width: 20px;
+      height: 2px;
+      margin: 5px auto;
+      background: currentColor;
+      transition: transform 160ms ease, opacity 160ms ease;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      color: var(--white);
+      background:
+        radial-gradient(circle at 82% 18%, rgba(0, 166, 166, 0.20), transparent 32%),
+        linear-gradient(135deg, var(--navy-3), var(--navy) 54%, var(--navy-2));
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -160px;
+      bottom: -280px;
+      width: 620px;
+      height: 620px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 50%;
+      box-shadow: 0 0 0 90px rgba(255, 255, 255, 0.025), 0 0 0 180px rgba(255, 255, 255, 0.018);
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      min-height: 690px;
+      grid-template-columns: minmax(0, 1.15fr) minmax(360px, 0.85fr);
+      align-items: center;
+      gap: 70px;
+      padding-block: 86px 80px;
+    }
+
+    .hero .eyebrow { color: #56d4cd; }
+
+    .hero h1 {
+      max-width: 760px;
+      margin: 0;
+      font-size: clamp(3.2rem, 7vw, 6.2rem);
+      font-weight: 730;
+      line-height: 0.97;
+      letter-spacing: -0.06em;
+    }
+
+    .hero h1 span {
+      display: block;
+      color: #55d8d1;
+    }
+
+    .hero-lead {
+      max-width: 660px;
+      margin: 28px 0 0;
+      color: #d5e2e9;
+      font-size: clamp(1.05rem, 2vw, 1.25rem);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 34px;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 50px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 20px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: transform 160ms ease, background 160ms ease, border-color 160ms ease;
+    }
+
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { color: var(--navy); background: #59ded6; }
+    .button-primary:hover { background: #77e7e0; }
+    .button-secondary { color: var(--white); border-color: rgba(255,255,255,0.28); background: rgba(255,255,255,0.06); }
+    .button-secondary:hover { border-color: rgba(255,255,255,0.52); background: rgba(255,255,255,0.1); }
+
+    .hero-panel {
+      position: relative;
+      min-height: 440px;
+    }
+
+    .rung-visual {
+      position: absolute;
+      inset: 0;
+    }
+
+    .rung {
+      position: absolute;
+      display: flex;
+      width: 240px;
+      min-height: 86px;
+      align-items: center;
+      gap: 14px;
+      padding: 18px;
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 18px;
+      background: rgba(255,255,255,0.07);
+      box-shadow: 0 20px 45px rgba(0,0,0,0.13);
+      backdrop-filter: blur(12px);
+    }
+
+    .rung b {
+      display: grid;
+      width: 38px;
+      height: 38px;
+      flex: 0 0 auto;
+      place-items: center;
+      border-radius: 10px;
+      color: var(--navy);
+      background: var(--teal);
+      font-size: 0.78rem;
+    }
+
+    .rung strong { display: block; font-size: 0.94rem; }
+    .rung small { display: block; margin-top: 3px; color: #b7cbd6; font-size: 0.76rem; }
+    .rung.one { left: 0; bottom: 12px; }
+    .rung.two { left: 72px; bottom: 126px; }
+    .rung.three { left: 144px; bottom: 240px; border-color: rgba(0,166,166,0.4); background: rgba(0,166,166,0.13); }
+
+    .hero-proof {
+      position: absolute;
+      right: -12px;
+      bottom: -8px;
+      width: 170px;
+      padding: 19px;
+      border-radius: 16px;
+      color: var(--navy);
+      background: var(--white);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-proof strong { display: block; color: var(--teal-dark); font-size: 1.7rem; line-height: 1; }
+    .hero-proof span { display: block; margin-top: 7px; color: var(--muted); font-size: 0.78rem; line-height: 1.35; }
+
+    .trust-strip {
+      border-bottom: 1px solid var(--line);
+      background: var(--white);
+    }
+
+    .trust-grid {
+      display: grid;
+      min-height: 102px;
+      grid-template-columns: 1fr 2.7fr;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .trust-label {
+      color: var(--navy);
+      font-size: 0.77rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .trust-items {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      color: #526575;
+      font-size: 0.87rem;
+      font-weight: 750;
+    }
+
+    .trust-items span { white-space: nowrap; }
+    .trust-items i { width: 4px; height: 4px; border-radius: 50%; background: var(--teal); }
+
+    section { padding-block: 105px; }
+
+    .services { background: var(--surface); }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .service-card {
+      min-height: 280px;
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(0,166,166,0.35);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .service-number {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      border-radius: 12px;
+      color: var(--teal-dark);
+      background: var(--teal-soft);
+      font-size: 0.78rem;
+      font-weight: 850;
+    }
+
+    .service-card h3 {
+      margin: 30px 0 12px;
+      color: var(--navy);
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+
+    .service-card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+
+    .outcomes {
+      overflow: hidden;
+      color: var(--white);
+      background: var(--navy);
+    }
+
+    .outcomes-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      align-items: center;
+      gap: 80px;
+    }
+
+    .outcomes .eyebrow { color: #50d0c9; }
+    .outcomes h2 { margin: 0 0 20px; font-size: clamp(2.1rem, 4vw, 3.65rem); line-height: 1.06; letter-spacing: -0.05em; }
+    .outcomes-copy > p { color: #c2d2db; }
+
+    .outcome-list { display: grid; gap: 12px; }
+
+    .outcome-item {
+      display: grid;
+      grid-template-columns: 50px 1fr;
+      align-items: start;
+      gap: 18px;
+      padding: 19px 22px;
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 16px;
+      background: rgba(255,255,255,0.05);
+    }
+
+    .outcome-item b { color: #5bded6; font-size: 1.2rem; }
+    .outcome-item strong { display: block; font-size: 1rem; }
+    .outcome-item p { margin: 5px 0 0; color: #afc4cf; font-size: 0.86rem; }
+
+    .approach-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .approach-grid::before {
+      content: "";
+      position: absolute;
+      z-index: 0;
+      top: 30px;
+      left: 8%;
+      right: 8%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--teal), var(--line));
+    }
+
+    .approach-step { position: relative; z-index: 1; }
+
+    .approach-step b {
+      display: grid;
+      width: 62px;
+      height: 62px;
+      place-items: center;
+      border: 6px solid var(--white);
+      border-radius: 50%;
+      color: var(--white);
+      background: var(--teal-dark);
+      box-shadow: 0 0 0 1px var(--line);
+      font-size: 0.82rem;
+    }
+
+    .approach-step h3 { margin: 25px 0 8px; color: var(--navy); font-size: 1.05rem; }
+    .approach-step p { margin: 0; color: var(--muted); font-size: 0.88rem; }
+
+    .industries { padding-top: 0; }
+
+    .industry-band {
+      display: grid;
+      grid-template-columns: 1.1fr 2fr;
+      align-items: center;
+      gap: 60px;
+      padding: 42px;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: linear-gradient(145deg, var(--surface), var(--white));
+    }
+
+    .industry-band h2 { margin: 0; color: var(--navy); font-size: 1.7rem; line-height: 1.2; }
+
+    .industry-tags { display: flex; flex-wrap: wrap; gap: 10px; }
+    .industry-tags span { padding: 10px 15px; border: 1px solid var(--line); border-radius: 999px; color: #3f5667; background: var(--white); font-size: 0.82rem; font-weight: 750; }
+
+    .team { background: var(--surface); }
+
+    .team-intro {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      align-items: end;
+      gap: 50px;
+      margin-bottom: 48px;
+    }
+
+    .team-intro .section-heading { margin: 0; }
+    .team-note { margin: 0; padding-left: 22px; border-left: 3px solid var(--teal); color: var(--muted); font-size: 0.9rem; }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .profile-card {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .profile-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-sm); }
+
+    .profile-photo {
+      position: relative;
+      height: 295px;
+      overflow: hidden;
+      background: #e9eff1;
+    }
+
+    .profile-photo::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 34%;
+      background: linear-gradient(transparent, rgba(11, 32, 51, 0.40));
+      pointer-events: none;
+    }
+
+    .profile-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 24%; transition: transform 300ms ease; }
+    .profile-card:hover .profile-photo img { transform: scale(1.025); }
+    .profile-card.samruddhi .profile-photo img { object-position: center 25%; }
+    .profile-card.gaurav .profile-photo img { object-position: center 16%; }
+    .profile-card.hetav .profile-photo img { object-position: center 18%; }
+
+    .profile-body { padding: 24px; }
+    .profile-body h3 { margin: 0; color: var(--navy); font-size: 1.28rem; letter-spacing: -0.025em; }
+    .profile-sip { display: block; margin-top: 6px; color: var(--teal-dark); font-size: 0.74rem; font-weight: 850; letter-spacing: 0.06em; text-transform: uppercase; }
+    .profile-education { margin: 17px 0 0; color: #415665; font-size: 0.82rem; font-weight: 650; }
+    .profile-expertise { margin: 15px 0 0; color: var(--muted); font-size: 0.87rem; }
+    .profile-expertise strong { color: var(--ink); }
+
+    .profile-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; }
+    .profile-tags span { padding: 6px 9px; border-radius: 999px; color: #42606a; background: #edf6f6; font-size: 0.69rem; font-weight: 750; }
+
+    .cta-section {
+      position: relative;
+      overflow: hidden;
+      color: var(--white);
+      background: linear-gradient(135deg, var(--navy-3), var(--navy));
+    }
+
+    .cta-section::before {
+      content: "";
+      position: absolute;
+      left: -110px;
+      top: -240px;
+      width: 520px;
+      height: 520px;
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 50%;
+      box-shadow: 0 0 0 70px rgba(255,255,255,0.02), 0 0 0 140px rgba(255,255,255,0.015);
+    }
+
+    .contact-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      align-items: center;
+      gap: 80px;
+    }
+
+    .contact-copy .eyebrow { color: #57d8d1; }
+    .contact-copy h2 { margin: 0 0 20px; font-size: clamp(2.2rem, 4.8vw, 4rem); line-height: 1.03; letter-spacing: -0.05em; }
+    .contact-copy p { color: #bfd1db; }
+
+    .contact-email {
+      display: inline-block;
+      margin-top: 18px;
+      color: #64e1da;
+      font-size: clamp(0.9rem, 1.8vw, 1.13rem);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .contact-card {
+      padding: 30px;
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 22px;
+      background: rgba(255,255,255,0.07);
+      box-shadow: var(--shadow-lg);
+      backdrop-filter: blur(14px);
+    }
+
+    .contact-card h3 { margin: 0 0 22px; font-size: 1.2rem; }
+
+    .field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; margin-bottom: 7px; color: #d2e0e7; font-size: 0.75rem; font-weight: 750; }
+    .field input, .field textarea, .field select {
+      width: 100%;
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 11px;
+      color: var(--white);
+      background: rgba(255,255,255,0.08);
+      outline: none;
+    }
+
+    .field input, .field select { height: 46px; padding: 0 13px; }
+    .field textarea { min-height: 105px; padding: 12px 13px; resize: vertical; }
+    .field input::placeholder, .field textarea::placeholder { color: #9fb4c1; }
+    .field select option { color: var(--ink); background: var(--white); }
+    .field input:focus, .field textarea:focus, .field select:focus { border-color: #5eddd6; box-shadow: 0 0 0 3px rgba(94,221,214,0.12); }
+
+    .submit-button {
+      width: 100%;
+      min-height: 50px;
+      border: 0;
+      border-radius: 999px;
+      color: var(--navy);
+      background: #5bded6;
+      font-weight: 850;
+      cursor: pointer;
+      transition: transform 160ms ease, background 160ms ease;
+    }
+
+    .submit-button:hover { transform: translateY(-2px); background: #78e8e1; }
+    .form-note { margin: 10px 0 0; color: #9eb4c1; font-size: 0.7rem; text-align: center; }
+
+    .site-footer {
+      padding-block: 44px 28px;
+      color: #b9cad4;
+      background: #081b2a;
+    }
+
+    .footer-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255,255,255,0.09);
+    }
+
+    .footer-top .brand { color: var(--white); }
+    .footer-top .brand-mark .step-1, .footer-top .brand-mark .step-2 { background: var(--white); }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 24px; }
+    .footer-links a { color: #b9cad4; font-size: 0.82rem; text-decoration: none; }
+    .footer-links a:hover { color: #63ddd6; }
+
+    .footer-bottom { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-top: 22px; font-size: 0.72rem; }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 520ms ease, transform 520ms ease;
+    }
+
+    .reveal.visible { opacity: 1; transform: none; }
+
+    @media (max-width: 980px) {
+      .nav-links {
+        position: absolute;
+        top: calc(100% + 1px);
+        left: 20px;
+        right: 20px;
+        display: none;
+        padding: 20px;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: var(--white);
+        box-shadow: var(--shadow-lg);
+      }
+
+      .nav-links.open { display: grid; }
+      .nav-links a { padding: 8px 4px; }
+      .nav-links .nav-cta { text-align: center; }
+      .menu-toggle { display: block; }
+      .menu-toggle.open span { opacity: 0; }
+      .menu-toggle.open::before { transform: translateY(7px) rotate(45deg); }
+      .menu-toggle.open::after { transform: translateY(-7px) rotate(-45deg); }
+
+      .hero-grid { grid-template-columns: 1fr; gap: 45px; padding-top: 76px; }
+      .hero-panel { min-height: 380px; max-width: 560px; width: 100%; margin-inline: auto; }
+      .rung.three { left: 144px; }
+
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .outcomes-grid, .contact-grid { grid-template-columns: 1fr; gap: 50px; }
+      .approach-grid { grid-template-columns: repeat(2, 1fr); gap: 38px 24px; }
+      .approach-grid::before { display: none; }
+      .industry-band { grid-template-columns: 1fr; gap: 25px; }
+      .team-intro { grid-template-columns: 1fr; gap: 22px; }
+      .team-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 700px) {
+      .container { width: min(calc(100% - 28px), var(--max)); }
+      section { padding-block: 78px; }
+      .nav { min-height: 70px; }
+      .brand-copy strong { font-size: 1.05rem; }
+      .brand-copy small { font-size: 0.5rem; }
+
+      .hero-grid { min-height: auto; padding-block: 72px 70px; }
+      .hero h1 { font-size: clamp(3rem, 15vw, 4.4rem); }
+      .hero-panel { min-height: 380px; transform: scale(0.92); transform-origin: left top; }
+      .hero-proof { right: 0; }
+
+      .trust-grid { grid-template-columns: 1fr; gap: 12px; padding-block: 24px; }
+      .trust-items { justify-content: flex-start; flex-wrap: wrap; }
+      .trust-items i { display: none; }
+
+      .services-grid, .team-grid { grid-template-columns: 1fr; }
+      .service-card { min-height: auto; }
+      .approach-grid { grid-template-columns: 1fr; }
+      .approach-step { display: grid; grid-template-columns: 62px 1fr; column-gap: 18px; }
+      .approach-step h3 { margin: 5px 0 6px; }
+      .approach-step p { grid-column: 2; }
+      .industry-band { padding: 28px; }
+      .profile-photo { height: 350px; }
+      .field-grid { grid-template-columns: 1fr; gap: 0; }
+      .contact-card { padding: 22px; }
+      .footer-top, .footer-bottom { align-items: flex-start; flex-direction: column; }
+    }
+
+    @media (max-width: 460px) {
+      .hero-panel { min-height: 430px; transform: none; }
+      .rung { width: 220px; }
+      .rung.one { left: 0; }
+      .rung.two { left: 34px; }
+      .rung.three { left: 68px; }
+      .hero-proof { right: 0; bottom: -5px; width: 150px; }
+      .profile-photo { height: 300px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="NextRung Consulting Services home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="step-1"></span><span class="step-2"></span><span class="step-3"></span>
+        </span>
+        <span class="brand-copy"><strong>NextRung</strong><small>Consulting Services</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#services">Services</a>
+        <a href="#approach">Approach</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="nav-cta">Start a conversation</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="eyebrow">Integrated business consulting</p>
+          <h1 id="hero-title">Clarity for the next move.<span>Momentum for the next rung.</span></h1>
+          <p class="hero-lead">We help organisations convert complex questions into practical strategy, sharper decisions and measurable execution.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="mailto:CorporateRelations@nextrungconsulting.site?subject=Consulting%20enquiry%20for%20NextRung">Discuss your challenge <span aria-hidden="true">&rarr;</span></a>
+            <a class="button button-secondary" href="#services">Explore our capabilities</a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Our consulting progression">
+          <div class="rung-visual">
+            <div class="rung one"><b>01</b><span><strong>Diagnose</strong><small>Frame the real business question.</small></span></div>
+            <div class="rung two"><b>02</b><span><strong>Design</strong><small>Build a clear, evidence-led path.</small></span></div>
+            <div class="rung three"><b>03</b><span><strong>Deliver</strong><small>Turn recommendations into action.</small></span></div>
+            <div class="hero-proof"><strong>6</strong><span>IIM Calcutta consultants with complementary expertise</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip" aria-label="Team credentials">
+      <div class="trust-grid container">
+        <div class="trust-label">Summer experience across</div>
+        <div class="trust-items">
+          <span>Citi</span><i></i><span>Kearney</span><i></i><span>Accenture</span><i></i><span>KPMG</span><i></i><span>Titan</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">What we do</p>
+          <h2 id="services-title">Cross-functional capability. One accountable team.</h2>
+          <p>From defining the right question to supporting implementation, we combine structured problem-solving with functional depth and operator-minded execution.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-number">01</div>
+            <h3>Strategy &amp; Growth</h3>
+            <p>Corporate and business-unit strategy, market entry, growth roadmaps, portfolio choices, competitive positioning and strategic planning.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-number">02</div>
+            <h3>Go-to-Market &amp; Customer</h3>
+            <p>Market sizing, customer segmentation, channel strategy, pricing, value proposition design and sales-funnel improvement.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-number">03</div>
+            <h3>Finance &amp; Risk</h3>
+            <p>Financial modelling, project and corporate finance, commercial diligence, credit and risk research, and investment decision support.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-number">04</div>
+            <h3>Operations Excellence</h3>
+            <p>Process redesign, productivity, supply chain, procurement, cost transformation, operating model and execution governance.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-number">05</div>
+            <h3>Analytics &amp; Intelligence</h3>
+            <p>Management dashboards, KPI systems, benchmarking, market intelligence, business analytics and decision-ready reporting.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-number">06</div>
+            <h3>Transformation &amp; Change</h3>
+            <p>Digital operations, transformation roadmaps, program management, stakeholder alignment and implementation support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="outcomes" aria-labelledby="outcomes-title">
+      <div class="outcomes-grid container">
+        <div class="outcomes-copy reveal">
+          <p class="eyebrow">How we create value</p>
+          <h2 id="outcomes-title">Recommendations designed to move.</h2>
+          <p>Our work is structured around the decision a client needs to make and the outcome the organisation needs to achieve.</p>
+        </div>
+        <div class="outcome-list">
+          <div class="outcome-item reveal"><b>01</b><div><strong>Decision clarity</strong><p>Separate signal from noise and align leadership around a fact-based choice.</p></div></div>
+          <div class="outcome-item reveal"><b>02</b><div><strong>Commercial impact</strong><p>Prioritise initiatives against value, feasibility, risk and time-to-impact.</p></div></div>
+          <div class="outcome-item reveal"><b>03</b><div><strong>Execution confidence</strong><p>Translate strategy into owners, milestones, metrics and a practical operating cadence.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="approach" id="approach" aria-labelledby="approach-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Our approach</p>
+          <h2 id="approach-title">Rigorous enough for the boardroom. Practical enough for Monday morning.</h2>
+          <p>A collaborative engagement model that keeps teams aligned, decisions transparent and recommendations grounded in operating reality.</p>
+        </div>
+        <div class="approach-grid">
+          <article class="approach-step reveal"><b>01</b><h3>Frame</h3><p>Align on the core question, success metrics, decision owners and project boundaries.</p></article>
+          <article class="approach-step reveal"><b>02</b><h3>Investigate</h3><p>Combine stakeholder insight, data analysis, market research and structured hypotheses.</p></article>
+          <article class="approach-step reveal"><b>03</b><h3>Design</h3><p>Build, test and prioritise recommendations with clear trade-offs and economics.</p></article>
+          <article class="approach-step reveal"><b>04</b><h3>Activate</h3><p>Define the roadmap, governance, KPIs and practical steps needed to deliver value.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="industries" aria-label="Sector experience">
+      <div class="container">
+        <div class="industry-band reveal">
+          <h2>Experience that travels across sectors.</h2>
+          <div class="industry-tags">
+            <span>Financial Services</span><span>Consumer &amp; Retail</span><span>Industrials &amp; Manufacturing</span><span>Technology</span><span>Infrastructure</span><span>Energy</span><span>Education &amp; Social Impact</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="team" id="about" aria-labelledby="team-title">
+      <div class="container">
+        <div class="team-intro">
+          <div class="section-heading reveal">
+            <p class="eyebrow">About the partnership</p>
+            <h2 id="team-title">Six perspectives. One standard of client impact.</h2>
+            <p>Our partners bring complementary expertise across strategy, finance, operations, analytics, transformation and growth.</p>
+          </div>
+          <p class="team-note reveal">Every profile begins with current college and summer internship experience, followed by the expertise each consultant brings to client work.</p>
+        </div>
+
+        <div class="team-grid">
+          <article class="profile-card reveal">
+            <div class="profile-photo"><img src="assets/team/ankit-patel.jpg" alt="Ankit Patel" loading="lazy"></div>
+            <div class="profile-body">
+              <h3>Ankit Patel</h3>
+              <span class="profile-sip">IIM Calcutta &middot; Ex-Citi, Corporate Banking</span>
+              <p class="profile-education">B.A. Foundations of Management, IIM Indore</p>
+              <p class="profile-expertise"><strong>Expertise:</strong> Corporate strategy, market entry and GTM, macroeconomic research, business analytics and stakeholder management.</p>
+              <div class="profile-tags"><span>Strategy</span><span>GTM</span><span>Analytics</span></div>
+            </div>
+          </article>
+
+          <article class="profile-card reveal">
+            <div class="profile-photo"><img src="assets/team/sushant-chaturvedi.jpg" alt="Sushant Chaturvedi" loading="lazy"></div>
+            <div class="profile-body">
+              <h3>Sushant Chaturvedi</h3>
+              <span class="profile-sip">IIM Calcutta &middot; Ex-Kearney, Consulting</span>
+              <p class="profile-education">BMS (Finance), University of Delhi</p>
+              <p class="profile-expertise"><strong>Expertise:</strong> Business strategy, financial services, performance improvement, corporate finance and executive dashboards.</p>
+              <div class="profile-tags"><span>Business Strategy</span><span>Finance</span><span>Performance</span></div>
+            </div>
+          </article>
+
+          <article class="profile-card samruddhi reveal">
+            <div class="profile-photo"><img src="assets/team/samruddhi-ingle.jpg" alt="Samruddhi Ingle" loading="lazy"></div>
+            <div class="profile-body">
+              <h3>Samruddhi Ingle</h3>
+              <span class="profile-sip">IIM Calcutta &middot; Ex-KPMG, Consulting</span>
+              <p class="profile-education">B.Tech, Production Engineering, SPPU</p>
+              <p class="profile-expertise"><strong>Expertise:</strong> Operations excellence, process redesign, manufacturing strategy, digital transformation and vendor management.</p>
+              <div class="profile-tags"><span>Operations</span><span>Manufacturing</span><span>Transformation</span></div>
+            </div>
+          </article>
+
+          <article class="profile-card gaurav reveal">
+            <div class="profile-photo"><img src="assets/team/gaurav-bohra.jpeg" alt="Gaurav Bohra" loading="lazy"></div>
+            <div class="profile-body">
+              <h3>Gaurav Bohra</h3>
+              <span class="profile-sip">IIM Calcutta &middot; Ex-Accenture, Consulting</span>
+              <p class="profile-education">B.Com (Hons.), University of Delhi</p>
+              <p class="profile-expertise"><strong>Expertise:</strong> Operations and supply chain, procurement, infrastructure advisory, market research and commercial analysis.</p>
+              <div class="profile-tags"><span>Supply Chain</span><span>Infrastructure</span><span>Commercial</span></div>
+            </div>
+          </article>
+
+          <article class="profile-card reveal">
+            <div class="profile-photo"><img src="assets/team/sumit-gupta.jpg" alt="Sumit Gupta" loading="lazy"></div>
+            <div class="profile-body">
+              <h3>Sumit Gupta</h3>
+              <span class="profile-sip">IIM Calcutta &middot; Ex-Accenture, Consulting</span>
+              <p class="profile-education">B.Com (Hons.), Banaras Hindu University</p>
+              <p class="profile-expertise"><strong>Expertise:</strong> Project finance, financial modelling, market intelligence, commercial analysis and executive reporting.</p>
+              <div class="profile-tags"><span>Project Finance</span><span>Modelling</span><span>Research</span></div>
+            </div>
+          </article>
+
+          <article class="profile-card hetav reveal">
+            <div class="profile-photo"><img src="assets/team/hetav-shah.jpg" alt="Hetav Shah" loading="lazy"></div>
+            <div class="profile-body">
+              <h3>Hetav Shah</h3>
+              <span class="profile-sip">IIM Calcutta &middot; Ex-Titan, General Management</span>
+              <p class="profile-education">BBA, Nirma University</p>
+              <p class="profile-expertise"><strong>Expertise:</strong> Growth strategy, customer insight, sales and operations, partnerships, product and program management.</p>
+              <div class="profile-tags"><span>Growth</span><span>Customer</span><span>Programs</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-grid container">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Start a conversation</p>
+          <h2 id="contact-title">What is your next rung?</h2>
+          <p>Tell us the decision, challenge or opportunity in front of you. We will connect you with the right blend of functional expertise.</p>
+          <a class="contact-email" href="mailto:CorporateRelations@nextrungconsulting.site">CorporateRelations@nextrungconsulting.site</a>
+        </div>
+        <form class="contact-card reveal" id="enquiry-form">
+          <h3>Share a brief</h3>
+          <div class="field-grid">
+            <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required></div>
+            <div class="field"><label for="company">Organisation</label><input id="company" name="company" type="text" autocomplete="organization" placeholder="Company name"></div>
+          </div>
+          <div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required></div>
+          <div class="field">
+            <label for="area">Area of interest</label>
+            <select id="area" name="area">
+              <option>Strategy &amp; Growth</option><option>Go-to-Market &amp; Customer</option><option>Finance &amp; Risk</option><option>Operations Excellence</option><option>Analytics &amp; Intelligence</option><option>Transformation &amp; Change</option><option>Other</option>
+            </select>
+          </div>
+          <div class="field"><label for="message">What would you like to solve?</label><textarea id="message" name="message" placeholder="A short description of the challenge, desired outcome and timeline"></textarea></div>
+          <button class="submit-button" type="submit">Prepare email enquiry</button>
+          <p class="form-note">This opens your email application with the enquiry pre-filled.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="#top" aria-label="Back to top">
+          <span class="brand-mark" aria-hidden="true"><span class="step-1"></span><span class="step-2"></span><span class="step-3"></span></span>
+          <span class="brand-copy"><strong>NextRung</strong><small>Consulting Services</small></span>
+        </a>
+        <div class="footer-links"><a href="#services">Services</a><a href="#approach">Approach</a><a href="#about">Partners</a><a href="mailto:CorporateRelations@nextrungconsulting.site">Email us</a></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; <span id="year"></span> NextRung Consulting Services. All rights reserved.</span><span>Clarity. Momentum. Measurable outcomes.</span></div>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuButton.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuButton.classList.toggle('open', open);
+      menuButton.setAttribute('aria-expanded', String(open));
+      menuButton.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuButton.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Open navigation menu');
+    }));
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(element => revealObserver.observe(element));
+
+    document.getElementById('enquiry-form').addEventListener('submit', (event) => {
+      event.preventDefault();
+      const form = new FormData(event.currentTarget);
+      const subject = `NextRung enquiry: ${form.get('area')}`;
+      const body = [
+        `Name: ${form.get('name')}`,
+        `Organisation: ${form.get('company') || 'Not specified'}`,
+        `Work email: ${form.get('email')}`,
+        `Area of interest: ${form.get('area')}`,
+        '',
+        'Challenge / opportunity:',
+        form.get('message') || 'Not specified'
+      ].join('\n');
+      window.location.href = `mailto:CorporateRelations@nextrungconsulting.site?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+  </script>
+</body>
+</html>
